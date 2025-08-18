@@ -1,5 +1,5 @@
 const express = require('express');
-const { randomBytes } = require('cryto');
+const { randomBytes } = require('crypto');
 
 const app = express();
 app.use(express.json());
@@ -18,6 +18,6 @@ app.post('/posts', (req, res) => {
 });
 
 
-app.listen(3000, () => {
-    console.log('Server is running on port 3000');
+app.listen(4000, () => {
+    console.log('Server is running on port 4000');
 });
